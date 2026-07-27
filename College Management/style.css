@@ -1,0 +1,198 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#003366;
+    color:#fff;
+    padding:15px 50px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+.logo img{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+.logo h2{
+    color: white;
+    font-size: 28px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap: 30px;
+}
+
+.nav-links li{
+    margin:0;
+}
+
+.nav-links a{
+    color:#fff;
+    text-decoration:none;
+    font-size: 18px;
+    font: weight 600px;
+}
+.nav-links a:hover{
+    color: #ffd700;
+}
+
+.btn{
+    text-decoration:none;
+    background:#fff;
+    color:#003366;
+    padding:10px 20px;
+    border-radius:5px;
+    font-weight: bold;
+}
+
+/* Hero */
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("jitbo.jpeg");
+    background-size:cover;
+    background-position:center;
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:22px;
+}
+
+.hero button{
+    padding:12px 30px;
+    border:none;
+    background:#ff9800;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Sections */
+
+section{
+    padding:60px 8%;
+    text-align:center;
+}
+
+.course-container,
+.faculty-container,
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.course-card,
+.faculty-card{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    background-color: #a6acb1;
+}
+
+
+
+.gallery img{
+    width:300px;
+    border-radius:10px;
+}
+
+/* Form */
+
+form{
+    max-width:450px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+form input,
+form select{
+    padding:12px;
+    margin:10px 0;
+}
+
+form button{
+    padding:12px;
+    background:#003366;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+#message{
+    margin-top:15px;
+    font-weight:bold;
+}
+
+/* Footer */
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:column;
+}
+
+.nav-links{
+    flex-direction:column;
+    margin-top:15px;
+}
+
+.nav-links li{
+    margin:10px 0;
+}
+
+.hero h1{
+    font-size:35px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+}
